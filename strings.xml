@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">JISAN BRO AI</string>
+    <string name="tagline">Your autonomous AI assistant</string>
+    <string name="status_setup">Setup needed: add Gemini API key</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="voice">Voice</string>
+    <string name="mic">Mic</string>
+    <string name="camera">Camera</string>
+    <string name="chat">Chat</string>
+    <string name="not_ready">%1$s is not implemented yet (planned for a later phase).</string>
+    <string name="m_screen">Screen Control</string>
+    <string name="m_agent">AI Agent</string>
+    <string name="m_builder">App Builder</string>
+    <string name="m_whatsapp">WhatsApp</string>
+    <string name="m_apps">Installed Apps</string>
+    <string name="m_wake">Wake Word</string>
+    <string name="m_memory">Memory</string>
+    <string name="m_reminders">Reminders</string>
+    <string name="m_notifications">Notifications</string>
+    <string name="m_keys">API Keys</string>
+    <string name="m_logs">Activity Logs</string>
+    <string name="m_settings">Settings</string>
+</resources>
